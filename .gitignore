@@ -1,0 +1,14 @@
+# Executable files
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Build folders
+build/
+Debug/
+Release/
+
+# VS Code workspace settings (optional)
+.vscode/
